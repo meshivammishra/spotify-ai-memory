@@ -770,7 +770,8 @@ Use this section to document the actual contributions of every group member. Upd
 
 ## Contributor
 
-5. Shivam Mishra - Video_Link (  https://drive.google.com/file/d/13DTm2OXPr8f1jckPutfqJjzDMbFau6cM/view?usp=sharing  )
+1. Shivam Mishra - Video_Link (  https://drive.google.com/file/d/13DTm2OXPr8f1jckPutfqJjzDMbFau6cM/view?usp=sharing  )
+2. Aryan Gupta - video link ( https://drive.google.com/file/d/1WMWmS4PLZvuNvTpDqpoEj5uT5Lt_urmF/view?usp=sharing )
    
 ### Suggested Areas of Responsibility
 
